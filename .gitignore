@@ -8,3 +8,5 @@ npm-debug.log
 .DS_Store
 build/
 .gradle/
+config.bat
+node_modules
