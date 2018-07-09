@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "start": "node_modules/react-native/packager/packager.sh"
+    "start": "node init && node_modules/react-native/packager/packager.sh"
   },
   "dependencies": {
     "react": "15.4.2",
